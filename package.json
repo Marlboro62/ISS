@@ -2,7 +2,7 @@
   "name": "iss-cards",
   "private": true,
   "description": "Construction des Cartes ISS et espace : dist/iss-cards.js et dist/iss-cards-maps.js (MapLibre GL et son style, sans CDN)",
-  "license": "MIT",
+  "license": "AGPL-3.0",
   "scripts": {
     "build": "node build.mjs"
   },
